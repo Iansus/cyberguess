@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberGuess</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0a0e12;--surface:#0c1016;--border:#1a2030;
+  --green:#00ff41;--yellow:#ffb800;--red:#ff3c3c;
+  --text:#c8d0d8;--dim:#556;--bright:#fff;
+  --font:'IBM Plex Mono','Courier New',monospace;
+}
+html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--font);font-size:14px}
+
+/* Scanlines */
+body::after{
+  content:'';position:fixed;inset:0;z-index:9999;pointer-events:none;
+  background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,.08) 2px,rgba(0,0,0,.08) 4px);
+}
+
+/* CRT vignette */
+body::before{
+  content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;
+  background:radial-gradient(ellipse at center,transparent 60%,rgba(0,0,0,.45) 100%);
+}
+
+#app{max-width:620px;margin:0 auto;padding:20px 16px;position:relative;z-index:1}
+
+/* ── Typography ── */
+h1.logo{font-size:clamp(32px,8vw,52px);font-weight:900;letter-spacing:6px;line-height:1.1;text-align:center}
+h1.logo .top{display:block;color:var(--green);text-shadow:2px 0 #ff004488,-2px 0 #00b3ff88}
+h1.logo .bot{display:block;color:var(--bright);font-size:.7em;letter-spacing:12px;font-weight:300;opacity:.9}
+.subtitle{text-align:center;color:var(--dim);font-size:12px;letter-spacing:3px;margin-top:8px}
+
+/* ── Buttons & inputs ── */
+input,select,textarea{
+  background:var(--surface);border:1px solid var(--border);border-radius:4px;
+  color:#e0e8f0;font-family:var(--font);font-size:14px;padding:12px 16px;outline:none;
+  transition:border-color .2s;
+}
+input:focus,select:focus{border-color:var(--green)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:10px 22px;border-radius:4px;font-family:var(--font);font-size:13px;
+  cursor:pointer;letter-spacing:2px;font-weight:700;transition:all .2s;border:1px solid;
+  background:transparent;
+}
+.btn-primary{background:#00ff4118;border-color:var(--green);color:var(--green)}
+.btn-primary:hover{background:#00ff4130}
+.btn-ghost{border-color:var(--border);color:var(--dim)}
+.btn-ghost:hover{border-color:#334;color:#aab}
+.btn-sm{padding:5px 12px;font-size:11px;letter-spacing:1px;font-weight:400}
+.btn-icon{padding:12px 20px;font-size:18px}
+.btn-del{padding:2px 8px;font-size:11px;border-color:#331111;color:var(--red);background:transparent}
+
+.diff-btn{
+  padding:5px 12px;border:1px solid var(--border);border-radius:4px;
+  background:transparent;color:var(--dim);font-size:11px;font-family:var(--font);
+  cursor:pointer;letter-spacing:1px;transition:all .2s;
+}
+.diff-btn.active{background:#00ff4120;border-color:var(--green);color:var(--green)}
+
+/* ── Layout helpers ── */
+.flex{display:flex}.gap-8{gap:8px}.gap-6{gap:6px}.gap-3{gap:3px}.gap-12{gap:12px}
+.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}
+.justify-between{justify-content:space-between}.flex-wrap{flex-wrap:wrap}.flex-1{flex:1}
+.text-center{text-align:center}.mb-4{margin-bottom:4px}.mb-8{margin-bottom:8px}.mb-12{margin-bottom:12px}
+.mb-16{margin-bottom:16px}.mb-20{margin-bottom:20px}.mb-24{margin-bottom:24px}.mt-8{margin-top:8px}
+.mt-12{margin-top:12px}.mt-16{margin-top:16px}.pt-20{padding-top:20px}.pt-40{padding-top:40px}
+
+/* ── Cards ── */
+.card{
+  background:var(--surface);border:1px solid var(--border);border-radius:8px;
+  padding:28px 20px;text-align:center;cursor:pointer;transition:border-color .3s,box-shadow .3s;
+  flex:1 1 240px;max-width:280px;
+}
+.card:hover{border-color:#223344;box-shadow:0 0 20px #00ff4108}
+.card-icon{font-size:36px;color:var(--green);margin-bottom:12px;filter:drop-shadow(0 0 8px #00ff4144)}
+.card-title{font-size:16px;font-weight:700;color:var(--bright);letter-spacing:2px;margin-bottom:8px}
+.card-desc{font-size:12px;color:#778;line-height:1.6}
+.card-tag{margin-top:16px;font-size:11px;color:var(--green);background:#00ff4112;padding:4px 12px;border-radius:20px;letter-spacing:2px;display:inline-block}
+
+/* ── Game UI ── */
+.top-bar{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:8px 12px;background:var(--surface);border:1px solid var(--border);border-radius:6px;
+  font-size:13px;letter-spacing:2px;margin-bottom:16px;
+}
+.progress-bar{display:flex;gap:3px;justify-content:center;margin-bottom:20px}
+.progress-dot{width:18px;height:4px;border-radius:2px;background:#222;transition:background .3s}
+.feedback{
+  padding:10px 16px;border:1px solid;border-radius:6px;font-size:13px;margin-bottom:16px;
+  background:var(--surface);letter-spacing:.5px;text-align:center;
+}
+.feedback.ok{border-color:var(--green);color:var(--green)}
+.feedback.partial{border-color:var(--yellow);color:var(--yellow)}
+.feedback.fail{border-color:var(--red);color:var(--red)}
+.feedback.typo{border-color:#ff8c00;color:#ff8c00}
+.feedback .typo-word{text-decoration:underline wavy #ff8c00;text-underline-offset:3px}
+
+.acronym-big{
+  font-size:clamp(36px,10vw,56px);font-weight:900;color:var(--bright);
+  letter-spacing:8px;text-shadow:0 0 30px #00ff4133;margin-bottom:8px;
+}
+.diff-label{font-size:11px;letter-spacing:2px;margin-bottom:12px}
+
+.hint-word{
+  display:inline-block;margin:0 4px 4px 0;padding:4px 10px;
+  border:1px solid #333;border-radius:4px;font-family:var(--font);font-size:14px;
+  color:#555;letter-spacing:1px;background:#ffffff06;
+}
+.hint-word.revealed{border-color:var(--green);color:var(--green);background:#00ff4118}
+
+.lives span{font-size:18px;transition:color .3s,filter .3s}
+.lives .alive{color:var(--green);filter:drop-shadow(0 0 4px var(--green))}
+.lives .dead{color:#331111}
+
+.strike-display{font-size:16px;letter-spacing:4px}
+
+/* ── Results ── */
+.score-big{font-size:56px;font-weight:900;color:var(--green);text-shadow:0 0 20px #00ff4133}
+.history-item{
+  display:flex;align-items:center;gap:12px;padding:8px 12px;
+  border-left:3px solid;background:#0c101688;margin-bottom:2px;border-radius:0 4px 4px 0;
+}
+.history-list{max-height:300px;overflow-y:auto;margin-bottom:20px}
+
+/* ── Manage ── */
+.list-wrap{max-height:400px;overflow-y:auto}
+.list-item{
+  display:flex;align-items:center;gap:10px;padding:6px 10px;
+  border-bottom:1px solid #111820;font-size:13px;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:#1a2030;border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:#2a3040}
+
+/* ── Hidden ── */
+.hidden{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+</style>
+</head>
+<body>
+
+<div id="app">
+  <!-- MENU -->
+  <div id="screen-menu" class="pt-40 flex flex-col items-center">
+    <div class="mb-24">
+      <h1 class="logo"><span class="top">CYBER</span><span class="bot">GUESS</span></h1>
+      <p class="subtitle">// acronym decryption challenge</p>
+    </div>
+    <div class="flex gap-16 flex-wrap justify-center mb-24" style="gap:16px">
+      <div class="card" onclick="startClassic()">
+        <div class="card-icon">⬡</div>
+        <div class="card-title">CLASSIC MODE</div>
+        <div class="card-desc">3 rounds × 5 acronyms<br>Easy → Medium → Hard<br>3 guesses per acronym, partial matches</div>
+        <div class="card-tag">15 QUESTIONS</div>
+      </div>
+      <div class="card" id="streak-card">
+        <div class="card-icon">∞</div>
+        <div class="card-title">STREAK MODE</div>
+        <div class="card-desc">How far can you go?<br>3 strikes and you're out<br>Exact match only</div>
+        <div class="flex gap-6 justify-center flex-wrap mt-12" id="streak-diff-btns"></div>
+        <button class="btn btn-primary mt-12" onclick="startStreak()">START STREAK ▸</button>
+      </div>
+    </div>
+    <button class="btn btn-ghost" onclick="showScreen('manage')">⚙ MANAGE ACRONYMS</button>
+    <div id="load-status" class="mt-8" style="font-size:11px;color:var(--dim)"></div>
+  </div>
+
+  <!-- CLASSIC GAME -->
+  <div id="screen-classic" class="hidden pt-20">
+    <div class="top-bar">
+      <div id="cl-round"></div>
+      <div style="color:var(--green)">SCORE: <span id="cl-score">0</span></div>
+    </div>
+    <div class="progress-bar" id="cl-progress"></div>
+    <div id="cl-feedback" class="feedback hidden"></div>
+    <div id="cl-feedback2" class="feedback hidden"></div>
+    <div class="text-center" style="padding:32px 16px">
+      <div class="acronym-big" id="cl-acronym"></div>
+      <div class="diff-label" id="cl-diff"></div>
+      <div id="cl-hints" class="flex flex-wrap justify-center mt-16" style="gap:0"></div>
+    </div>
+    <div class="flex justify-center gap-8 mb-20 lives" id="cl-lives"></div>
+    <div class="flex gap-8">
+      <input id="cl-input" class="flex-1" placeholder="Type the full meaning..." autocomplete="off">
+      <button class="btn btn-primary btn-icon" onclick="classicSubmit()">⏎</button>
+    </div>
+  </div>
+
+  <!-- STREAK GAME -->
+  <div id="screen-streak" class="hidden pt-20">
+    <div class="top-bar">
+      <div style="color:var(--green)">STREAK: <span id="st-streak">0</span></div>
+      <div style="color:var(--yellow)">BEST: <span id="st-best">0</span></div>
+      <div id="st-strikes" class="strike-display"></div>
+    </div>
+    <div id="st-feedback" class="feedback hidden"></div>
+    <div class="text-center" style="padding:32px 16px">
+      <div class="acronym-big" id="st-acronym"></div>
+      <div class="diff-label" id="st-diff"></div>
+    </div>
+    <div class="flex gap-8">
+      <input id="st-input" class="flex-1" placeholder="Exact meaning required..." autocomplete="off">
+      <button class="btn btn-primary btn-icon" onclick="streakSubmit()">⏎</button>
+    </div>
+    <div class="text-center mt-8" style="font-size:11px;color:var(--dim)">SCORE: <span id="st-score">0</span> pts</div>
+  </div>
+
+  <!-- RESULTS -->
+  <div id="screen-results" class="hidden pt-20">
+    <h2 class="text-center mb-20" id="res-title" style="color:var(--green);font-size:24px;font-weight:700;letter-spacing:4px"></h2>
+    <div class="text-center mb-20" style="padding:24px;background:var(--surface);border:1px solid var(--border);border-radius:8px">
+      <div class="score-big" id="res-score"></div>
+      <div id="res-sub" style="color:#889;font-size:13px;margin-top:4px"></div>
+    </div>
+    <div class="history-list" id="res-history"></div>
+    <div class="text-center">
+      <button class="btn btn-primary" onclick="showScreen('menu')">↩ BACK TO MENU</button>
+    </div>
+  </div>
+
+  <!-- MANAGE -->
+  <div id="screen-manage" class="hidden pt-20">
+    <div class="flex justify-between items-center mb-16">
+      <h2 style="color:var(--green);font-size:18px;font-weight:700">⚙ ACRONYM DATABASE</h2>
+      <button class="btn btn-ghost btn-sm" onclick="showScreen('menu')">↩ BACK</button>
+    </div>
+    <div class="flex gap-8 mb-16 flex-wrap">
+      <input id="mg-acro" style="flex:0 0 90px" placeholder="ACRO">
+      <input id="mg-meaning" class="flex-1" placeholder="Full Meaning" style="min-width:140px">
+      <select id="mg-diff"><option value="1">EASY</option><option value="2" selected>MED</option><option value="3">HARD</option></select>
+      <button class="btn btn-primary btn-icon" onclick="addCustom()" style="padding:10px 16px;font-size:16px">+</button>
+    </div>
+    <div class="flex gap-8 mb-16 items-center flex-wrap">
+      <button class="btn btn-ghost btn-sm" onclick="exportCustom()">↓ EXPORT</button>
+      <button class="btn btn-ghost btn-sm" onclick="document.getElementById('mg-file').click()">↑ IMPORT</button>
+      <input type="file" id="mg-file" accept=".json" style="display:none" onchange="importCustom(event)">
+      <span style="color:var(--dim);font-size:11px" id="mg-counts"></span>
+    </div>
+    <div class="flex gap-8 mb-12 flex-wrap">
+      <input id="mg-search" class="flex-1" placeholder="Search..." style="min-width:120px" oninput="renderManageList()">
+      <button class="diff-btn active" data-f="all" onclick="setManageFilter('all')">ALL</button>
+      <button class="diff-btn" data-f="1" onclick="setManageFilter('1')">EASY</button>
+      <button class="diff-btn" data-f="2" onclick="setManageFilter('2')">MED</button>
+      <button class="diff-btn" data-f="3" onclick="setManageFilter('3')">HARD</button>
+    </div>
+    <div id="mg-custom-section"></div>
+    <div class="list-wrap" id="mg-list"></div>
+  </div>
+</div>
+
+<script>
+// ─── State ───────────────────────────────────────────────────────────────────
+const LS_KEY = 'cyberguess_custom_acronyms';
+const DIFF_LABELS = {1:'EASY',2:'MEDIUM',3:'HARD'};
+const DIFF_COLORS = {1:'var(--green)',2:'var(--yellow)',3:'var(--red)'};
+
+let builtinAcronyms = [];
+let customAcronyms = [];
+let allAcronyms = [];
+let streakDifficulty = 'mixed';
+let manageFilter = 'all';
+
+// Classic state
+let cl = {};
+// Streak state
+let st = {};
+// Last guess per mode (for ArrowUp recall)
+let lastGuessCl = '';
+let lastGuessSt = '';
+
+// ─── Init ────────────────────────────────────────────────────────────────────
+(async function init() {
+  customAcronyms = loadCustom();
+  try {
+    const resp = await fetch('./acronyms.json');
+    builtinAcronyms = await resp.json();
+    document.getElementById('load-status').textContent = `${builtinAcronyms.length} built-in acronyms loaded`;
+  } catch(e) {
+    document.getElementById('load-status').textContent = '⚠ Could not load acronyms.json — place it next to this HTML file';
+    document.getElementById('load-status').style.color = 'var(--red)';
+    builtinAcronyms = [];
+  }
+  rebuildAll();
+  renderStreakDiffBtns();
+})();
+
+function rebuildAll() { allAcronyms = [...builtinAcronyms, ...customAcronyms]; }
+function loadCustom() { try { const r = JSON.parse(localStorage.getItem(LS_KEY)||'[]'); return Array.isArray(r)?r:[]; } catch{ return []; } }
+function saveCustom() { localStorage.setItem(LS_KEY, JSON.stringify(customAcronyms)); }
+
+// ─── Screen management ──────────────────────────────────────────────────────
+function showScreen(name) {
+  document.querySelectorAll('#app > div').forEach(d => d.classList.add('hidden'));
+  document.getElementById('screen-'+name).classList.remove('hidden');
+  if (name === 'manage') renderManage();
+}
+
+// ─── Helpers ─────────────────────────────────────────────────────────────────
+function shuffle(arr) { const a=[...arr]; for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]} return a; }
+function normalize(s) { return s.toLowerCase().replace(/[^a-z0-9]/g,' ').replace(/\s+/g,' ').trim(); }
+function wordsOf(s) { return normalize(s).split(' ').filter(Boolean); }
+
+// Damerau-Levenshtein distance (handles transpositions as 1 op)
+function damLev(a, b) {
+  const m = a.length, n = b.length;
+  const dp = Array.from({length:m+1}, ()=>Array(n+1).fill(0));
+  for(let i=0;i<=m;i++) dp[i][0]=i;
+  for(let j=0;j<=n;j++) dp[0][j]=j;
+  for(let i=1;i<=m;i++)
+    for(let j=1;j<=n;j++) {
+      const cost = a[i-1]!==b[j-1]?1:0;
+      dp[i][j] = Math.min(
+        dp[i-1][j]+1,
+        dp[i][j-1]+1,
+        dp[i-1][j-1]+cost
+      );
+      if(i>1 && j>1 && a[i-1]===b[j-2] && a[i-2]===b[j-1])
+        dp[i][j] = Math.min(dp[i][j], dp[i-2][j-2]+cost);
+    }
+  return dp[m][n];
+}
+
+// Per-word analysis: match guess words to answer words
+// Each answer word gets: { word, status: 'exact'|'typo'|'miss', guessedAs, dist }
+function analyzeGuess(guess, answer) {
+  const gw = wordsOf(guess), aw = wordsOf(answer);
+  if(!gw.length) return { words: aw.map(w=>({word:w,status:'miss',guessedAs:null,dist:99})) };
+
+  const usedGuess = new Set();
+  const words = [];
+
+  // Pass 1: exact matches
+  for(const aWord of aw) {
+    const idx = gw.findIndex((g,i) => !usedGuess.has(i) && g === aWord);
+    if(idx !== -1) {
+      usedGuess.add(idx);
+      words.push({word:aWord, status:'exact', guessedAs:aWord, dist:0});
+    } else {
+      words.push({word:aWord, status:'pending', guessedAs:null, dist:99});
+    }
+  }
+
+  // Pass 2: fuzzy matches for remaining — compute dam-lev
+  for(const r of words) {
+    if(r.status !== 'pending') continue;
+    let bestIdx=-1, bestDist=Infinity, bestWord=null;
+    for(let i=0;i<gw.length;i++) {
+      if(usedGuess.has(i)) continue;
+      const d = damLev(gw[i], r.word);
+      if(d < bestDist) { bestIdx=i; bestDist=d; bestWord=gw[i]; }
+    }
+    if(bestIdx !== -1 && bestDist <= 1) {
+      usedGuess.add(bestIdx);
+      r.status = 'typo';
+      r.guessedAs = bestWord;
+      r.dist = bestDist;
+    } else {
+      r.status = 'miss';
+      r.dist = bestDist;
+      if(bestWord) r.guessedAs = bestWord;
+    }
+  }
+
+  return { words };
+}
+
+// Build feedback showing only the typo'd word(s) — underlines what the user typed, does NOT reveal the answer
+function buildTypoOnlyFeedback(analysis) {
+  return analysis.words
+    .filter(r => r.status === 'typo')
+    .map(r => `<span class="typo-word">${r.guessedAs}</span>`)
+    .join(', ');
+}
+
+// Build full answer display with typo words underlined
+function buildFullAnswerWithTypos(answer, analysis) {
+  const originalWords = answer.replace(/[^a-zA-Z0-9]/g,' ').replace(/\s+/g,' ').trim().split(' ');
+  return analysis.words.map((r, i) => {
+    const display = originalWords[i] || r.word;
+    if(r.status === 'typo') return `<span class="typo-word">${display}</span>`;
+    return display;
+  }).join(' ');
+}
+
+// ─── Streak difficulty buttons ───────────────────────────────────────────────
+function renderStreakDiffBtns() {
+  const c = document.getElementById('streak-diff-btns');
+  c.innerHTML = '';
+  [{v:'mixed',l:'MIXED'},{v:'1',l:'EASY'},{v:'2',l:'MED'},{v:'3',l:'HARD'}].forEach(d => {
+    const b = document.createElement('button');
+    b.className = 'diff-btn' + (streakDifficulty===d.v?' active':'');
+    b.textContent = d.l;
+    b.onclick = () => { streakDifficulty=d.v; renderStreakDiffBtns(); };
+    c.appendChild(b);
+  });
+}
+
+// ─── CLASSIC MODE ────────────────────────────────────────────────────────────
+function startClassic() {
+  rebuildAll();
+  const pool = {1:[],2:[],3:[]};
+  allAcronyms.forEach(a => pool[a.difficulty]?.push(a));
+  const questions = [...shuffle(pool[1]).slice(0,5), ...shuffle(pool[2]).slice(0,5), ...shuffle(pool[3]).slice(0,5)];
+  cl = {questions, idx:0, attempts:3, score:0, history:[], guess:'', revealedWords:[], feedback:null, feedback2:null};
+  showScreen('classic');
+  renderClassic();
+  document.getElementById('cl-input').focus();
+}
+
+function renderClassic(keepInput) {
+  const q = cl.questions[cl.idx];
+  if(!q) return;
+  const round = cl.idx<5?1:cl.idx<10?2:3;
+  document.getElementById('cl-round').innerHTML = `<span style="color:${DIFF_COLORS[round]};font-weight:700">ROUND ${round} — ${DIFF_LABELS[round]}</span>`;
+  document.getElementById('cl-score').textContent = cl.score;
+  document.getElementById('cl-acronym').textContent = q.acronym;
+  document.getElementById('cl-diff').innerHTML = `<span style="color:${DIFF_COLORS[q.difficulty]}">${DIFF_LABELS[q.difficulty]}</span>`;
+  if(!keepInput) document.getElementById('cl-input').value = '';
+
+  // Progress dots
+  const pb = document.getElementById('cl-progress');
+  pb.innerHTML = '';
+  cl.questions.forEach((_, i) => {
+    const d = document.createElement('div');
+    d.className = 'progress-dot';
+    if (i < cl.idx) d.style.background = cl.history[i]?.success ? 'var(--green)' : 'var(--red)';
+    else if (i === cl.idx) d.style.background = 'var(--green)';
+    pb.appendChild(d);
+  });
+
+  // Lives
+  const lv = document.getElementById('cl-lives');
+  lv.innerHTML = '';
+  for(let i=0;i<3;i++){
+    const s=document.createElement('span');
+    s.textContent='◆';
+    s.className=i<cl.attempts?'alive':'dead';
+    lv.appendChild(s);
+  }
+  const counter = document.createElement('span');
+  counter.style.cssText='color:var(--dim);font-size:12px;margin-left:8px';
+  counter.textContent=`${cl.idx+1}/${cl.questions.length}`;
+  lv.appendChild(counter);
+
+  // Hints
+  const hw = document.getElementById('cl-hints');
+  hw.innerHTML = '';
+  wordsOf(q.meaning).forEach(w => {
+    const s = document.createElement('span');
+    const revealed = cl.revealedWords.includes(w);
+    s.className = 'hint-word' + (revealed?' revealed':'');
+    s.textContent = revealed ? w.toUpperCase() : '•'.repeat(w.length);
+    hw.appendChild(s);
+  });
+
+  // Feedback
+  renderFeedback('cl-feedback', cl.feedback);
+  renderFeedback('cl-feedback2', cl.feedback2 || null);
+}
+
+function classicSubmit() {
+  const input = document.getElementById('cl-input');
+  const guess = input.value.trim();
+  if(!guess) return;
+  lastGuessCl = guess;
+  const q = cl.questions[cl.idx];
+  const a = analyzeGuess(guess, q.meaning);
+
+  const exactWords = a.words.filter(r=>r.status==='exact').map(r=>r.word);
+  const typoWords  = a.words.filter(r=>r.status==='typo');
+  const missWords   = a.words.filter(r=>r.status==='miss');
+  const allExactOrTypo = missWords.length === 0;
+
+  // Helper: build the typo alert line (just underlines the user's misspelled words)
+  const typoAlert = typoWords.length > 0
+    ? {type:'typo', text:`⚠ Typo on: ${buildTypoOnlyFeedback(a)}`}
+    : null;
+
+  // ── Case 1: Every word matched exactly ──
+  if(allExactOrTypo && typoWords.length === 0) {
+    const points = cl.attempts;
+    cl.history.push({acronym:q.acronym, meaning:q.meaning, points, success:true});
+    cl.score += points;
+    cl.feedback = {type:'ok', text:`✓ ${q.meaning}`, extra:` +${points}pt`};
+    cl.feedback2 = null;
+    cl.idx++; cl.attempts=3; cl.revealedWords=[];
+    if(cl.idx >= cl.questions.length) { finishClassic(); return; }
+    renderClassic(); input.focus(); return;
+  }
+
+  // ── Case 2: Every word matched, but some with typos (dam-lev=1) ──
+  // Free retry, keep input
+  if(allExactOrTypo && typoWords.length > 0) {
+    cl.feedback = typoAlert;
+    cl.feedback2 = null;
+    cl.revealedWords = [...new Set([...cl.revealedWords, ...exactWords])];
+    renderClassic(true); input.focus(); return;
+  }
+
+  // ── Case 3: Some words missed — check for dam-lev=1 near-misses among missed words ──
+  const gw = wordsOf(guess);
+  // Find missed words where the user's guess word is dam-lev=1 from the answer word
+  const damLev1Misses = missWords.filter(r => gw.some(g => damLev(g, r.word) === 1));
+  // Get the user's typo'd guess words for those near-misses
+  const nearMissGuessWords = damLev1Misses.map(r => {
+    const best = gw.reduce((b, g) => {
+      const d = damLev(g, r.word);
+      return d < b.d ? {w:g, d} : b;
+    }, {w:null, d:99});
+    return best.w;
+  }).filter(Boolean);
+
+  const hasNearMiss = damLev1Misses.length > 0;
+
+  // Build partial match feedback (for exact matches)
+  const partialFeedback = exactWords.length > 0
+    ? {type:'partial', text:`Partial! Matched: ${exactWords.join(', ')}`}
+    : null;
+
+  // Build near-miss typo feedback (underline user's misspelled guess words)
+  const nearMissFeedback = hasNearMiss
+    ? {type:'typo', text:`⚠ Typo on: ${nearMissGuessWords.map(w=>`<span class="typo-word">${w}</span>`).join(', ')}`}
+    : null;
+
+  if(hasNearMiss) {
+    // Free retry — don't lose a life
+    cl.revealedWords = [...new Set([...cl.revealedWords, ...exactWords])];
+
+    // Also include any typo words from the analysis (words that matched at dam-lev=1)
+    const allTypoFeedbacks = [];
+    if(typoAlert) allTypoFeedbacks.push(typoAlert.text);
+    if(nearMissFeedback) allTypoFeedbacks.push(nearMissFeedback.text);
+    const combinedTypo = {type:'typo', text: allTypoFeedbacks.join(' · ')};
+
+    if(partialFeedback) {
+      cl.feedback = partialFeedback;
+      cl.feedback2 = combinedTypo;
+    } else {
+      cl.feedback = combinedTypo;
+      cl.feedback2 = null;
+    }
+    renderClassic(true); input.focus(); return;
+  }
+
+  // ── Case 4: Normal miss (dam-lev >= 2 on all missed words) — lose a life ──
+  cl.attempts--;
+  if(cl.attempts <= 0) {
+    cl.history.push({acronym:q.acronym, meaning:q.meaning, points:0, success:false});
+    cl.feedback = {type:'fail', text:`✗ Answer: ${q.meaning}`};
+    cl.feedback2 = null;
+    cl.idx++; cl.attempts=3; cl.revealedWords=[];
+    if(cl.idx >= cl.questions.length) { finishClassic(); return; }
+  } else {
+    cl.revealedWords = [...new Set([...cl.revealedWords, ...exactWords])];
+    // Show partial + typo if applicable
+    if(exactWords.length > 0) {
+      cl.feedback = {type:'partial', text:`Partial! Matched: ${exactWords.join(', ')} — ${cl.attempts} guess${cl.attempts>1?'es':''} left`};
+    } else {
+      cl.feedback = {type:'partial', text:`No words matched — ${cl.attempts} guess${cl.attempts>1?'es':''} left`};
+    }
+    cl.feedback2 = typoAlert; // show typo info alongside if any words had dam-lev=1
+  }
+  renderClassic(); input.focus();
+}
+
+function finishClassic() {
+  showResults({mode:'classic', history:cl.history, score:cl.score, total:cl.questions.length*3});
+}
+
+// ─── STREAK MODE ─────────────────────────────────────────────────────────────
+function startStreak() {
+  rebuildAll();
+  const pool = streakDifficulty==='mixed'
+    ? shuffle(allAcronyms)
+    : shuffle(allAcronyms.filter(a => a.difficulty===parseInt(streakDifficulty)));
+  st = {pool, idx:0, strikes:0, maxStrikes:3, streak:0, best:0, score:0, history:[], feedback:null};
+  showScreen('streak');
+  renderStreak();
+  document.getElementById('st-input').focus();
+}
+
+function renderStreak(keepInput) {
+  const q = st.pool[st.idx];
+  if(!q) return;
+  document.getElementById('st-streak').textContent = st.streak;
+  document.getElementById('st-best').textContent = st.best;
+  document.getElementById('st-score').textContent = st.score;
+  document.getElementById('st-acronym').textContent = q.acronym;
+  document.getElementById('st-diff').innerHTML = `<span style="color:${DIFF_COLORS[q.difficulty]}">${DIFF_LABELS[q.difficulty]} — ${q.acronym.length} letters</span>`;
+  if(!keepInput) document.getElementById('st-input').value = '';
+
+  // Strikes
+  const sd = document.getElementById('st-strikes');
+  sd.innerHTML = '';
+  sd.style.color = 'var(--red)';
+  sd.textContent = '✕'.repeat(st.strikes) + '◇'.repeat(st.maxStrikes - st.strikes);
+
+  renderFeedback('st-feedback', st.feedback);
+}
+
+function streakSubmit() {
+  const input = document.getElementById('st-input');
+  const guess = input.value.trim();
+  if(!guess) return;
+  lastGuessSt = guess;
+  const q = st.pool[st.idx];
+  const a = analyzeGuess(guess, q.meaning);
+
+  const typoWords = a.words.filter(r=>r.status==='typo');
+  const missWords = a.words.filter(r=>r.status==='miss');
+  const allExactOrTypo = missWords.length === 0;
+
+  // ── Case 1: Perfect match ──
+  if(allExactOrTypo && typoWords.length === 0) {
+    st.streak++;
+    st.best = Math.max(st.streak, st.best);
+    st.score += q.difficulty;
+    st.history.push({acronym:q.acronym, meaning:q.meaning, success:true});
+    st.feedback = {type:'ok', text:`✓ ${q.meaning}`};
+    st.idx++;
+    if(st.idx >= st.pool.length) { finishStreak(); return; }
+    renderStreak(); input.focus(); return;
+  }
+
+  // ── Case 2: Full match but with typos (dam-lev=1) — free retry ──
+  if(allExactOrTypo && typoWords.length > 0) {
+    st.feedback = {type:'typo', text:`⚠ That was close — check your spelling`};
+    renderStreak(true); input.focus(); return;
+  }
+
+  // ── Case 3: Some words missed — check if any miss is dam-lev=1 ──
+  const gw = wordsOf(guess);
+  const hasDamLev1Miss = missWords.some(r => gw.some(g => damLev(g, r.word) === 1));
+
+  if(hasDamLev1Miss) {
+    // Free retry — don't reveal anything
+    st.feedback = {type:'typo', text:`⚠ That was close — try again`};
+    renderStreak(true); input.focus(); return;
+  }
+
+  // ── Case 4: Real miss (dam-lev >= 2) — strike + skip ──
+  st.strikes++;
+  st.streak = 0;
+  st.history.push({acronym:q.acronym, meaning:q.meaning, success:false});
+  st.feedback = {type:'fail', text:`✗ Was: ${q.meaning}`};
+  st.idx++;
+  if(st.strikes >= st.maxStrikes || st.idx >= st.pool.length) { finishStreak(); return; }
+  renderStreak(); input.focus();
+}
+
+function finishStreak() {
+  showResults({mode:'streak', history:st.history, streak:st.best, score:st.score});
+}
+
+// ─── Feedback helper ─────────────────────────────────────────────────────────
+function renderFeedback(elId, fb) {
+  const el = document.getElementById(elId);
+  if(!fb) { el.classList.add('hidden'); return; }
+  el.classList.remove('hidden','ok','partial','fail','typo');
+  el.classList.add(fb.type);
+  el.innerHTML = fb.text + (fb.extra||'');
+}
+
+// ─── Results ─────────────────────────────────────────────────────────────────
+function showResults(res) {
+  showScreen('results');
+  const isClassic = res.mode === 'classic';
+  document.getElementById('res-title').textContent = isClassic ? 'MISSION COMPLETE' : 'STREAK OVER';
+  if(isClassic) {
+    document.getElementById('res-score').innerHTML = `${res.score}<span style="font-size:20px;color:var(--dim)">/${res.total}</span>`;
+    document.getElementById('res-sub').textContent = `${Math.round((res.score/res.total)*100)}% accuracy`;
+  } else {
+    document.getElementById('res-score').textContent = res.streak;
+    document.getElementById('res-sub').textContent = `best streak — ${res.score} pts`;
+  }
+  const hl = document.getElementById('res-history');
+  hl.innerHTML = '';
+  res.history.forEach(h => {
+    const d = document.createElement('div');
+    d.className = 'history-item';
+    d.style.borderLeftColor = h.success ? 'var(--green)' : 'var(--red)';
+    d.innerHTML = `
+      <span style="color:${h.success?'var(--green)':'var(--red)'};font-weight:700;min-width:70px">${h.acronym}</span>
+      <span style="color:#aab;flex:1;font-size:12px">${h.meaning}</span>
+      ${isClassic ? `<span style="color:${h.points>0?'var(--green)':'#553333'};font-size:12px;font-weight:700">+${h.points}</span>` : ''}
+    `;
+    hl.appendChild(d);
+  });
+}
+
+// ─── Manage ──────────────────────────────────────────────────────────────────
+function renderManage() {
+  document.getElementById('mg-counts').textContent = `${customAcronyms.length} custom / ${builtinAcronyms.length} built-in`;
+  renderManageList();
+}
+
+function setManageFilter(f) {
+  manageFilter = f;
+  document.querySelectorAll('#screen-manage .diff-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.f === f);
+  });
+  renderManageList();
+}
+
+function renderManageList() {
+  const search = (document.getElementById('mg-search')?.value||'').toLowerCase();
+  const filter = manageFilter;
+  const matches = a => {
+    if(filter!=='all' && a.difficulty!==parseInt(filter)) return false;
+    if(search && !a.acronym.toLowerCase().includes(search) && !a.meaning.toLowerCase().includes(search)) return false;
+    return true;
+  };
+
+  // Custom section
+  const cs = document.getElementById('mg-custom-section');
+  const filteredCustom = customAcronyms.filter(matches);
+  if(filteredCustom.length > 0) {
+    cs.innerHTML = `<div style="color:var(--yellow);font-size:11px;letter-spacing:2px;margin-bottom:6px">CUSTOM ENTRIES</div>`;
+    filteredCustom.forEach((a) => {
+      const idx = customAcronyms.indexOf(a);
+      const d = document.createElement('div');
+      d.className = 'list-item';
+      d.innerHTML = `
+        <span style="color:${DIFF_COLORS[a.difficulty]};font-weight:700;min-width:70px">${a.acronym}</span>
+        <span style="color:#aab;flex:1;font-size:12px">${a.meaning}</span>
+        <button class="btn btn-del" onclick="removeCustom(${idx})">✕</button>
+      `;
+      cs.appendChild(d);
+    });
+  } else {
+    cs.innerHTML = '';
+  }
+
+  // All list
+  rebuildAll();
+  const displayed = allAcronyms.filter(matches);
+  const ml = document.getElementById('mg-list');
+  ml.innerHTML = `<div style="color:var(--dim);font-size:11px;letter-spacing:2px;margin-bottom:6px">ALL (${displayed.length})</div>`;
+  displayed.forEach(a => {
+    const d = document.createElement('div');
+    d.className = 'list-item';
+    d.innerHTML = `
+      <span style="color:${DIFF_COLORS[a.difficulty]};font-weight:700;min-width:70px">${a.acronym}</span>
+      <span style="color:#aab;flex:1;font-size:12px">${a.meaning}</span>
+      <span style="color:#445;font-size:10px">${DIFF_LABELS[a.difficulty]}</span>
+    `;
+    ml.appendChild(d);
+  });
+}
+
+function addCustom() {
+  const acro = document.getElementById('mg-acro').value.trim().toUpperCase();
+  const meaning = document.getElementById('mg-meaning').value.trim();
+  const diff = parseInt(document.getElementById('mg-diff').value);
+  if(!acro||!meaning) return;
+  customAcronyms.push({acronym:acro, meaning, difficulty:diff, custom:true});
+  saveCustom(); rebuildAll();
+  document.getElementById('mg-acro').value='';
+  document.getElementById('mg-meaning').value='';
+  renderManage();
+}
+
+function removeCustom(idx) {
+  customAcronyms.splice(idx,1);
+  saveCustom(); rebuildAll();
+  renderManage();
+}
+
+function exportCustom() {
+  const blob = new Blob([JSON.stringify(customAcronyms,null,2)],{type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href=url; a.download='cyberguess_custom_acronyms.json'; a.click();
+  URL.revokeObjectURL(url);
+}
+
+function importCustom(e) {
+  const file = e.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    try {
+      const data = JSON.parse(ev.target.result);
+      if(Array.isArray(data)) {
+        data.forEach(item => {
+          if(item.acronym && item.meaning && item.difficulty) {
+            if(!customAcronyms.some(c => c.acronym===item.acronym)) {
+              customAcronyms.push({...item, custom:true});
+            }
+          }
+        });
+        saveCustom(); rebuildAll(); renderManage();
+      }
+    } catch{ alert('Invalid JSON file'); }
+  };
+  reader.readAsText(file);
+  e.target.value='';
+}
+
+// ─── Keyboard ────────────────────────────────────────────────────────────────
+document.addEventListener('keydown', e => {
+  if(e.key==='Enter') {
+    if(!document.getElementById('screen-classic').classList.contains('hidden')) classicSubmit();
+    if(!document.getElementById('screen-streak').classList.contains('hidden')) streakSubmit();
+  }
+  if(e.key==='ArrowUp') {
+    const clInput = document.getElementById('cl-input');
+    const stInput = document.getElementById('st-input');
+    if(!document.getElementById('screen-classic').classList.contains('hidden') && document.activeElement === clInput) {
+      e.preventDefault();
+      clInput.value = lastGuessCl;
+      // Move cursor to end
+      clInput.setSelectionRange(lastGuessCl.length, lastGuessCl.length);
+    }
+    if(!document.getElementById('screen-streak').classList.contains('hidden') && document.activeElement === stInput) {
+      e.preventDefault();
+      stInput.value = lastGuessSt;
+      stInput.setSelectionRange(lastGuessSt.length, lastGuessSt.length);
+    }
+  }
+});
+</script>
+</body>
+</html>

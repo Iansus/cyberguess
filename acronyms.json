@@ -1,0 +1,2972 @@
+[
+  {
+    "acronym": "2FA",
+    "meaning": "Two Factor Authentication",
+    "difficulty": 1
+  },
+  {
+    "acronym": "AD",
+    "meaning": "Active Directory",
+    "difficulty": 1
+  },
+  {
+    "acronym": "AES",
+    "meaning": "Advanced Encryption Standard",
+    "difficulty": 1
+  },
+  {
+    "acronym": "AI",
+    "meaning": "Artificial Intelligence",
+    "difficulty": 1
+  },
+  {
+    "acronym": "API",
+    "meaning": "Application Programming Interface",
+    "difficulty": 1
+  },
+  {
+    "acronym": "AV",
+    "meaning": "Antivirus",
+    "difficulty": 1
+  },
+  {
+    "acronym": "BCP",
+    "meaning": "Business Continuity Planning",
+    "difficulty": 1
+  },
+  {
+    "acronym": "BIOS",
+    "meaning": "Basic Input Output System",
+    "difficulty": 1
+  },
+  {
+    "acronym": "BYOD",
+    "meaning": "Bring Your Own Device",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CCTV",
+    "meaning": "Closed Circuit Television",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CDN",
+    "meaning": "Content Delivery Network",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CEO",
+    "meaning": "Chief Executive Officer",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CERT",
+    "meaning": "Computer Emergency Response Team",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CIA",
+    "meaning": "Confidentiality Integrity Availability",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CIO",
+    "meaning": "Chief Information Officer",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CISO",
+    "meaning": "Chief Information Security Officer",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CLI",
+    "meaning": "Command Line Interface",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CPU",
+    "meaning": "Central Processing Unit",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CSS",
+    "meaning": "Cascading Style Sheets",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CTF",
+    "meaning": "Capture the Flag",
+    "difficulty": 1
+  },
+  {
+    "acronym": "CTO",
+    "meaning": "Chief Technology Officer",
+    "difficulty": 1
+  },
+  {
+    "acronym": "DDoS",
+    "meaning": "Distributed Denial of Service",
+    "difficulty": 1
+  },
+  {
+    "acronym": "DES",
+    "meaning": "Data Encryption Standard",
+    "difficulty": 1
+  },
+  {
+    "acronym": "DNS",
+    "meaning": "Domain Name System",
+    "difficulty": 1
+  },
+  {
+    "acronym": "DOS",
+    "meaning": "Denial of Service",
+    "difficulty": 1
+  },
+  {
+    "acronym": "FTP",
+    "meaning": "File Transfer Protocol",
+    "difficulty": 1
+  },
+  {
+    "acronym": "GDPR",
+    "meaning": "General Data Protection Regulation",
+    "difficulty": 1
+  },
+  {
+    "acronym": "GPS",
+    "meaning": "Global Positioning System",
+    "difficulty": 1
+  },
+  {
+    "acronym": "GPU",
+    "meaning": "Graphics Processing Unit",
+    "difficulty": 1
+  },
+  {
+    "acronym": "GUI",
+    "meaning": "Graphical User Interface",
+    "difficulty": 1
+  },
+  {
+    "acronym": "HDD",
+    "meaning": "Hard Disk Drive",
+    "difficulty": 1
+  },
+  {
+    "acronym": "HTML",
+    "meaning": "Hypertext Markup Language",
+    "difficulty": 1
+  },
+  {
+    "acronym": "HTTP",
+    "meaning": "Hypertext Transfer Protocol",
+    "difficulty": 1
+  },
+  {
+    "acronym": "HTTPS",
+    "meaning": "Hypertext Transfer Protocol Secure",
+    "difficulty": 1
+  },
+  {
+    "acronym": "IaaS",
+    "meaning": "Infrastructure as a Service",
+    "difficulty": 1
+  },
+  {
+    "acronym": "IOT",
+    "meaning": "Internet of Things",
+    "difficulty": 1
+  },
+  {
+    "acronym": "IP",
+    "meaning": "Internet Protocol",
+    "difficulty": 1
+  },
+  {
+    "acronym": "IR",
+    "meaning": "Incident Response",
+    "difficulty": 1
+  },
+  {
+    "acronym": "ISO",
+    "meaning": "International Organization for Standardization",
+    "difficulty": 1
+  },
+  {
+    "acronym": "ISP",
+    "meaning": "Internet Service Provider",
+    "difficulty": 1
+  },
+  {
+    "acronym": "IT",
+    "meaning": "Information Technology",
+    "difficulty": 1
+  },
+  {
+    "acronym": "LAN",
+    "meaning": "Local Area Network",
+    "difficulty": 1
+  },
+  {
+    "acronym": "MAC",
+    "meaning": "Media Access Control",
+    "difficulty": 1
+  },
+  {
+    "acronym": "MD5",
+    "meaning": "Message Digest 5",
+    "difficulty": 1
+  },
+  {
+    "acronym": "MDM",
+    "meaning": "Mobile Device Management",
+    "difficulty": 1
+  },
+  {
+    "acronym": "MFA",
+    "meaning": "Multi Factor Authentication",
+    "difficulty": 1
+  },
+  {
+    "acronym": "NAC",
+    "meaning": "Network Access Control",
+    "difficulty": 1
+  },
+  {
+    "acronym": "NFC",
+    "meaning": "Near Field Communication",
+    "difficulty": 1
+  },
+  {
+    "acronym": "NIC",
+    "meaning": "Network Interface Card",
+    "difficulty": 1
+  },
+  {
+    "acronym": "NMAP",
+    "meaning": "Network Mapper",
+    "difficulty": 1
+  },
+  {
+    "acronym": "NTP",
+    "meaning": "Network Time Protocol",
+    "difficulty": 1
+  },
+  {
+    "acronym": "OS",
+    "meaning": "Operating System",
+    "difficulty": 1
+  },
+  {
+    "acronym": "OT",
+    "meaning": "Operational Technology",
+    "difficulty": 1
+  },
+  {
+    "acronym": "OTP",
+    "meaning": "One Time Password",
+    "difficulty": 1
+  },
+  {
+    "acronym": "PaaS",
+    "meaning": "Platform as a Service",
+    "difficulty": 1
+  },
+  {
+    "acronym": "PDF",
+    "meaning": "Portable Document Format",
+    "difficulty": 1
+  },
+  {
+    "acronym": "PII",
+    "meaning": "Personally Identifiable Information",
+    "difficulty": 1
+  },
+  {
+    "acronym": "PIN",
+    "meaning": "Personal Identification Number",
+    "difficulty": 1
+  },
+  {
+    "acronym": "QR",
+    "meaning": "Quick Response",
+    "difficulty": 1
+  },
+  {
+    "acronym": "RAM",
+    "meaning": "Random Access Memory",
+    "difficulty": 1
+  },
+  {
+    "acronym": "RSA",
+    "meaning": "Rivest Shamir Adleman",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SaaS",
+    "meaning": "Software as a Service",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SCADA",
+    "meaning": "Supervisory Control and Data Acquisition",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SFTP",
+    "meaning": "Secure File Transfer Protocol",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SHA",
+    "meaning": "Secure Hash Algorithm",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SIM",
+    "meaning": "Subscriber Identity Module",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SMS",
+    "meaning": "Short Message Service",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SOC",
+    "meaning": "Security Operations Center",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SQL",
+    "meaning": "Structured Query Language",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SSD",
+    "meaning": "Solid State Drive",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SSH",
+    "meaning": "Secure Shell",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SSID",
+    "meaning": "Service Set Identifier",
+    "difficulty": 1
+  },
+  {
+    "acronym": "SSL",
+    "meaning": "Secure Sockets Layer",
+    "difficulty": 1
+  },
+  {
+    "acronym": "TCP",
+    "meaning": "Transmission Control Protocol",
+    "difficulty": 1
+  },
+  {
+    "acronym": "TLS",
+    "meaning": "Transport Layer Security",
+    "difficulty": 1
+  },
+  {
+    "acronym": "UDP",
+    "meaning": "User Datagram Protocol",
+    "difficulty": 1
+  },
+  {
+    "acronym": "URL",
+    "meaning": "Uniform Resource Locator",
+    "difficulty": 1
+  },
+  {
+    "acronym": "USB",
+    "meaning": "Universal Serial Bus",
+    "difficulty": 1
+  },
+  {
+    "acronym": "VDI",
+    "meaning": "Virtual Desktop Infrastructure",
+    "difficulty": 1
+  },
+  {
+    "acronym": "VM",
+    "meaning": "Virtual Machine",
+    "difficulty": 1
+  },
+  {
+    "acronym": "VPN",
+    "meaning": "Virtual Private Network",
+    "difficulty": 1
+  },
+  {
+    "acronym": "WAN",
+    "meaning": "Wide Area Network",
+    "difficulty": 1
+  },
+  {
+    "acronym": "WEP",
+    "meaning": "Wired Equivalent Privacy",
+    "difficulty": 1
+  },
+  {
+    "acronym": "WiFi",
+    "meaning": "Wireless Fidelity",
+    "difficulty": 1
+  },
+  {
+    "acronym": "WLAN",
+    "meaning": "Wireless Local Area Network",
+    "difficulty": 1
+  },
+  {
+    "acronym": "WPA",
+    "meaning": "Wi-Fi Protected Access",
+    "difficulty": 1
+  },
+  {
+    "acronym": "WWW",
+    "meaning": "World Wide Web",
+    "difficulty": 1
+  },
+  {
+    "acronym": "XSS",
+    "meaning": "Cross Site Scripting",
+    "difficulty": 1
+  },
+  {
+    "acronym": "AAA",
+    "meaning": "Authentication Authorization and Accounting",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ACL",
+    "meaning": "Access Control List",
+    "difficulty": 2
+  },
+  {
+    "acronym": "APT",
+    "meaning": "Advanced Persistent Threat",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ARP",
+    "meaning": "Address Resolution Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ASN",
+    "meaning": "Autonomous System Number",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ATO",
+    "meaning": "Authority to Operate",
+    "difficulty": 2
+  },
+  {
+    "acronym": "AUP",
+    "meaning": "Acceptable Use Policy",
+    "difficulty": 2
+  },
+  {
+    "acronym": "BAS",
+    "meaning": "Breach and Attack Simulation",
+    "difficulty": 2
+  },
+  {
+    "acronym": "BEC",
+    "meaning": "Business Email Compromise",
+    "difficulty": 2
+  },
+  {
+    "acronym": "BGP",
+    "meaning": "Border Gateway Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "BIA",
+    "meaning": "Business Impact Analysis",
+    "difficulty": 2
+  },
+  {
+    "acronym": "C2",
+    "meaning": "Command and Control",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CA",
+    "meaning": "Certificate Authority",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CAPTCHA",
+    "meaning": "Completely Automated Public Turing test to tell Computers and Humans Apart",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CASB",
+    "meaning": "Cloud Access Security Broker",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CCPA",
+    "meaning": "California Consumer Privacy Act",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CDR",
+    "meaning": "Content Disarm and Reconstruction",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CEH",
+    "meaning": "Certified Ethical Hacker",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CFAA",
+    "meaning": "Computer Fraud and Abuse Act",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CICD",
+    "meaning": "Continuous Integration Continuous Deployment",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CIDR",
+    "meaning": "Classless Inter Domain Routing",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CIS",
+    "meaning": "Center for Internet Security",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CISA",
+    "meaning": "Cybersecurity and Infrastructure Security Agency",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CISM",
+    "meaning": "Certified Information Security Manager",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CISSP",
+    "meaning": "Certified Information Systems Security Professional",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CMDB",
+    "meaning": "Configuration Management Database",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CMMC",
+    "meaning": "Cybersecurity Maturity Model Certification",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CNAPP",
+    "meaning": "Cloud Native Application Protection Platform",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CORS",
+    "meaning": "Cross Origin Resource Sharing",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CRL",
+    "meaning": "Certificate Revocation List",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CSF",
+    "meaning": "Cybersecurity Framework",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CSIRT",
+    "meaning": "Computer Security Incident Response Team",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CSP",
+    "meaning": "Content Security Policy",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CSPM",
+    "meaning": "Cloud Security Posture Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CSRF",
+    "meaning": "Cross Site Request Forgery",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CTI",
+    "meaning": "Cyber Threat Intelligence",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CUI",
+    "meaning": "Controlled Unclassified Information",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CVE",
+    "meaning": "Common Vulnerabilities and Exposures",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CVSS",
+    "meaning": "Common Vulnerability Scoring System",
+    "difficulty": 2
+  },
+  {
+    "acronym": "CWE",
+    "meaning": "Common Weakness Enumeration",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DAST",
+    "meaning": "Dynamic Application Security Testing",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DCS",
+    "meaning": "Distributed Control System",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DFIR",
+    "meaning": "Digital Forensics and Incident Response",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DGA",
+    "meaning": "Domain Generation Algorithm",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DH",
+    "meaning": "Diffie Hellman",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DHCP",
+    "meaning": "Dynamic Host Configuration Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DLL",
+    "meaning": "Dynamic Link Library",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DLP",
+    "meaning": "Data Loss Prevention",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DMZ",
+    "meaning": "Demilitarized Zone",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DNSSEC",
+    "meaning": "Domain Name System Security Extensions",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DORA",
+    "meaning": "Digital Operational Resilience Act",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DPI",
+    "meaning": "Deep Packet Inspection",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DRM",
+    "meaning": "Digital Rights Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DRP",
+    "meaning": "Disaster Recovery Planning",
+    "difficulty": 2
+  },
+  {
+    "acronym": "DSA",
+    "meaning": "Digital Signature Algorithm",
+    "difficulty": 2
+  },
+  {
+    "acronym": "EAP",
+    "meaning": "Extensible Authentication Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "EASM",
+    "meaning": "External Attack Surface Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "EDR",
+    "meaning": "Endpoint Detection and Response",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ELK",
+    "meaning": "Elasticsearch Logstash Kibana",
+    "difficulty": 2
+  },
+  {
+    "acronym": "EMM",
+    "meaning": "Enterprise Mobility Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ENISA",
+    "meaning": "European Union Agency for Cybersecurity",
+    "difficulty": 2
+  },
+  {
+    "acronym": "FAIR",
+    "meaning": "Factor Analysis of Information Risk",
+    "difficulty": 2
+  },
+  {
+    "acronym": "FDE",
+    "meaning": "Full Disk Encryption",
+    "difficulty": 2
+  },
+  {
+    "acronym": "FedRAMP",
+    "meaning": "Federal Risk and Authorization Management Program",
+    "difficulty": 2
+  },
+  {
+    "acronym": "FERPA",
+    "meaning": "Family Educational Rights and Privacy Act",
+    "difficulty": 2
+  },
+  {
+    "acronym": "FIM",
+    "meaning": "File Integrity Monitoring",
+    "difficulty": 2
+  },
+  {
+    "acronym": "FIPS",
+    "meaning": "Federal Information Processing Standards",
+    "difficulty": 2
+  },
+  {
+    "acronym": "FIRST",
+    "meaning": "Forum of Incident Response and Security Teams",
+    "difficulty": 2
+  },
+  {
+    "acronym": "FISMA",
+    "meaning": "Federal Information Security Management Act",
+    "difficulty": 2
+  },
+  {
+    "acronym": "FQDN",
+    "meaning": "Fully Qualified Domain Name",
+    "difficulty": 2
+  },
+  {
+    "acronym": "GCIH",
+    "meaning": "GIAC Certified Incident Handler",
+    "difficulty": 2
+  },
+  {
+    "acronym": "GLBA",
+    "meaning": "Gramm Leach Bliley Act",
+    "difficulty": 2
+  },
+  {
+    "acronym": "GPG",
+    "meaning": "GNU Privacy Guard",
+    "difficulty": 2
+  },
+  {
+    "acronym": "GPO",
+    "meaning": "Group Policy Object",
+    "difficulty": 2
+  },
+  {
+    "acronym": "GPP",
+    "meaning": "Group Policy Preferences",
+    "difficulty": 2
+  },
+  {
+    "acronym": "GRC",
+    "meaning": "Governance Risk and Compliance",
+    "difficulty": 2
+  },
+  {
+    "acronym": "GRE",
+    "meaning": "Generic Routing Encapsulation",
+    "difficulty": 2
+  },
+  {
+    "acronym": "GSEC",
+    "meaning": "GIAC Security Essentials Certification",
+    "difficulty": 2
+  },
+  {
+    "acronym": "HIPAA",
+    "meaning": "Health Insurance Portability and Accountability Act",
+    "difficulty": 2
+  },
+  {
+    "acronym": "HSTS",
+    "meaning": "HTTP Strict Transport Security",
+    "difficulty": 2
+  },
+  {
+    "acronym": "IAM",
+    "meaning": "Identity and Access Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "IAST",
+    "meaning": "Interactive Application Security Testing",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ICMP",
+    "meaning": "Internet Control Message Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ICS",
+    "meaning": "Industrial Control System",
+    "difficulty": 2
+  },
+  {
+    "acronym": "IDOR",
+    "meaning": "Insecure Direct Object Reference",
+    "difficulty": 2
+  },
+  {
+    "acronym": "IDS",
+    "meaning": "Intrusion Detection System",
+    "difficulty": 2
+  },
+  {
+    "acronym": "IMAP",
+    "meaning": "Internet Message Access Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "IOC",
+    "meaning": "Indicator of Compromise",
+    "difficulty": 2
+  },
+  {
+    "acronym": "IPS",
+    "meaning": "Intrusion Prevention System",
+    "difficulty": 2
+  },
+  {
+    "acronym": "IPSec",
+    "meaning": "Internet Protocol Security",
+    "difficulty": 2
+  },
+  {
+    "acronym": "IRP",
+    "meaning": "Incident Response Plan",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ISMS",
+    "meaning": "Information Security Management System",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ITIL",
+    "meaning": "Information Technology Infrastructure Library",
+    "difficulty": 2
+  },
+  {
+    "acronym": "JWT",
+    "meaning": "JSON Web Token",
+    "difficulty": 2
+  },
+  {
+    "acronym": "KEV",
+    "meaning": "Known Exploited Vulnerabilities",
+    "difficulty": 2
+  },
+  {
+    "acronym": "KMS",
+    "meaning": "Key Management Service",
+    "difficulty": 2
+  },
+  {
+    "acronym": "KPI",
+    "meaning": "Key Performance Indicator",
+    "difficulty": 2
+  },
+  {
+    "acronym": "KRI",
+    "meaning": "Key Risk Indicator",
+    "difficulty": 2
+  },
+  {
+    "acronym": "L2TP",
+    "meaning": "Layer 2 Tunneling Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "LDAP",
+    "meaning": "Lightweight Directory Access Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "LFI",
+    "meaning": "Local File Inclusion",
+    "difficulty": 2
+  },
+  {
+    "acronym": "LSASS",
+    "meaning": "Local Security Authority Subsystem Service",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MAM",
+    "meaning": "Mobile Application Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MDR",
+    "meaning": "Managed Detection and Response",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MISP",
+    "meaning": "Malware Information Sharing Platform",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MITM",
+    "meaning": "Man in the Middle",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MPLS",
+    "meaning": "Multiprotocol Label Switching",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MSSP",
+    "meaning": "Managed Security Service Provider",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MTBF",
+    "meaning": "Mean Time Between Failures",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MTTD",
+    "meaning": "Mean Time to Detect",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MTTR",
+    "meaning": "Mean Time to Recover",
+    "difficulty": 2
+  },
+  {
+    "acronym": "MTU",
+    "meaning": "Maximum Transmission Unit",
+    "difficulty": 2
+  },
+  {
+    "acronym": "NAT",
+    "meaning": "Network Address Translation",
+    "difficulty": 2
+  },
+  {
+    "acronym": "NDA",
+    "meaning": "Non Disclosure Agreement",
+    "difficulty": 2
+  },
+  {
+    "acronym": "NDR",
+    "meaning": "Network Detection and Response",
+    "difficulty": 2
+  },
+  {
+    "acronym": "NFV",
+    "meaning": "Network Functions Virtualization",
+    "difficulty": 2
+  },
+  {
+    "acronym": "NGFW",
+    "meaning": "Next Generation Firewall",
+    "difficulty": 2
+  },
+  {
+    "acronym": "NIS2",
+    "meaning": "Network and Information Security Directive 2",
+    "difficulty": 2
+  },
+  {
+    "acronym": "NIST",
+    "meaning": "National Institute of Standards and Technology",
+    "difficulty": 2
+  },
+  {
+    "acronym": "NTLM",
+    "meaning": "New Technology LAN Manager",
+    "difficulty": 2
+  },
+  {
+    "acronym": "NVD",
+    "meaning": "National Vulnerability Database",
+    "difficulty": 2
+  },
+  {
+    "acronym": "OAuth",
+    "meaning": "Open Authorization",
+    "difficulty": 2
+  },
+  {
+    "acronym": "OPSEC",
+    "meaning": "Operational Security",
+    "difficulty": 2
+  },
+  {
+    "acronym": "OSCP",
+    "meaning": "Offensive Security Certified Professional",
+    "difficulty": 2
+  },
+  {
+    "acronym": "OSINT",
+    "meaning": "Open Source Intelligence",
+    "difficulty": 2
+  },
+  {
+    "acronym": "OSPF",
+    "meaning": "Open Shortest Path First",
+    "difficulty": 2
+  },
+  {
+    "acronym": "OWASP",
+    "meaning": "Open Worldwide Application Security Project",
+    "difficulty": 2
+  },
+  {
+    "acronym": "PAM",
+    "meaning": "Privileged Access Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "PCAP",
+    "meaning": "Packet Capture",
+    "difficulty": 2
+  },
+  {
+    "acronym": "PCI DSS",
+    "meaning": "Payment Card Industry Data Security Standard",
+    "difficulty": 2
+  },
+  {
+    "acronym": "PGP",
+    "meaning": "Pretty Good Privacy",
+    "difficulty": 2
+  },
+  {
+    "acronym": "PHI",
+    "meaning": "Protected Health Information",
+    "difficulty": 2
+  },
+  {
+    "acronym": "PKI",
+    "meaning": "Public Key Infrastructure",
+    "difficulty": 2
+  },
+  {
+    "acronym": "PLC",
+    "meaning": "Programmable Logic Controller",
+    "difficulty": 2
+  },
+  {
+    "acronym": "POAM",
+    "meaning": "Plan of Action and Milestones",
+    "difficulty": 2
+  },
+  {
+    "acronym": "POC",
+    "meaning": "Proof of Concept",
+    "difficulty": 2
+  },
+  {
+    "acronym": "POP3",
+    "meaning": "Post Office Protocol 3",
+    "difficulty": 2
+  },
+  {
+    "acronym": "PPTP",
+    "meaning": "Point to Point Tunneling Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "QoS",
+    "meaning": "Quality of Service",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RACI",
+    "meaning": "Responsible Accountable Consulted Informed",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RADIUS",
+    "meaning": "Remote Authentication Dial In User Service",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RAT",
+    "meaning": "Remote Access Trojan",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RBAC",
+    "meaning": "Role Based Access Control",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RBI",
+    "meaning": "Remote Browser Isolation",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RCE",
+    "meaning": "Remote Code Execution",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RDP",
+    "meaning": "Remote Desktop Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "REST",
+    "meaning": "Representational State Transfer",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RFI",
+    "meaning": "Remote File Inclusion",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RMF",
+    "meaning": "Risk Management Framework",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ROI",
+    "meaning": "Return on Investment",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RPO",
+    "meaning": "Recovery Point Objective",
+    "difficulty": 2
+  },
+  {
+    "acronym": "RTO",
+    "meaning": "Recovery Time Objective",
+    "difficulty": 2
+  },
+  {
+    "acronym": "S/MIME",
+    "meaning": "Secure Multipurpose Internet Mail Extensions",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SAML",
+    "meaning": "Security Assertion Markup Language",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SANS",
+    "meaning": "SysAdmin Audit Network and Security",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SASE",
+    "meaning": "Secure Access Service Edge",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SAST",
+    "meaning": "Static Application Security Testing",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SBOM",
+    "meaning": "Software Bill of Materials",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SCP",
+    "meaning": "Secure Copy Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SD-WAN",
+    "meaning": "Software Defined Wide Area Network",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SDN",
+    "meaning": "Software Defined Networking",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SELinux",
+    "meaning": "Security Enhanced Linux",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SIEM",
+    "meaning": "Security Information and Event Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SIGMA",
+    "meaning": "Generic Signature Format for SIEM Systems",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SLA",
+    "meaning": "Service Level Agreement",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SMB",
+    "meaning": "Server Message Block",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SMTP",
+    "meaning": "Simple Mail Transfer Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SNMP",
+    "meaning": "Simple Network Management Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SOAP",
+    "meaning": "Simple Object Access Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SOAR",
+    "meaning": "Security Orchestration Automation and Response",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SOC2",
+    "meaning": "System and Organization Controls 2",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SOCKS",
+    "meaning": "Socket Secure",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SOW",
+    "meaning": "Statement of Work",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SOX",
+    "meaning": "Sarbanes Oxley Act",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SPN",
+    "meaning": "Service Principal Name",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SQLi",
+    "meaning": "Structured Query Language Injection",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SRE",
+    "meaning": "Site Reliability Engineering",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SSO",
+    "meaning": "Single Sign On",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SSP",
+    "meaning": "System Security Plan",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SSPM",
+    "meaning": "SaaS Security Posture Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SSRF",
+    "meaning": "Server Side Request Forgery",
+    "difficulty": 2
+  },
+  {
+    "acronym": "STIGs",
+    "meaning": "Security Technical Implementation Guides",
+    "difficulty": 2
+  },
+  {
+    "acronym": "STP",
+    "meaning": "Spanning Tree Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "STRIDE",
+    "meaning": "Spoofing Tampering Repudiation Information Disclosure Denial of Service Elevation of Privilege",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SWG",
+    "meaning": "Secure Web Gateway",
+    "difficulty": 2
+  },
+  {
+    "acronym": "SYSLOG",
+    "meaning": "System Logging Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "TACACS",
+    "meaning": "Terminal Access Controller Access Control System",
+    "difficulty": 2
+  },
+  {
+    "acronym": "TCP/IP",
+    "meaning": "Transmission Control Protocol Internet Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "TFTP",
+    "meaning": "Trivial File Transfer Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "TIP",
+    "meaning": "Threat Intelligence Platform",
+    "difficulty": 2
+  },
+  {
+    "acronym": "TLP",
+    "meaning": "Traffic Light Protocol",
+    "difficulty": 2
+  },
+  {
+    "acronym": "TOR",
+    "meaning": "The Onion Router",
+    "difficulty": 2
+  },
+  {
+    "acronym": "TPRM",
+    "meaning": "Third Party Risk Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "TTL",
+    "meaning": "Time to Live",
+    "difficulty": 2
+  },
+  {
+    "acronym": "TTP",
+    "meaning": "Tactics Techniques and Procedures",
+    "difficulty": 2
+  },
+  {
+    "acronym": "UEM",
+    "meaning": "Unified Endpoint Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "UTM",
+    "meaning": "Unified Threat Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "vCISO",
+    "meaning": "Virtual Chief Information Security Officer",
+    "difficulty": 2
+  },
+  {
+    "acronym": "VLAN",
+    "meaning": "Virtual Local Area Network",
+    "difficulty": 2
+  },
+  {
+    "acronym": "VPC",
+    "meaning": "Virtual Private Cloud",
+    "difficulty": 2
+  },
+  {
+    "acronym": "VRM",
+    "meaning": "Vendor Risk Management",
+    "difficulty": 2
+  },
+  {
+    "acronym": "WAF",
+    "meaning": "Web Application Firewall",
+    "difficulty": 2
+  },
+  {
+    "acronym": "WAP",
+    "meaning": "Wireless Access Point",
+    "difficulty": 2
+  },
+  {
+    "acronym": "WMI",
+    "meaning": "Windows Management Instrumentation",
+    "difficulty": 2
+  },
+  {
+    "acronym": "XDR",
+    "meaning": "Extended Detection and Response",
+    "difficulty": 2
+  },
+  {
+    "acronym": "XXE",
+    "meaning": "XML External Entity",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ZTNA",
+    "meaning": "Zero Trust Network Access",
+    "difficulty": 2
+  },
+  {
+    "acronym": "ABAC",
+    "meaning": "Attribute Based Access Control",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ADCS",
+    "meaning": "Active Directory Certificate Services",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ADFS",
+    "meaning": "Active Directory Federation Services",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AEAD",
+    "meaning": "Authenticated Encryption with Associated Data",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AEP",
+    "meaning": "Advanced Endpoint Protection",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AH",
+    "meaning": "Authentication Header",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AICPA",
+    "meaning": "American Institute of Certified Public Accountants",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ALB",
+    "meaning": "Application Load Balancer",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ALE",
+    "meaning": "Annualized Loss Expectancy",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ALPN",
+    "meaning": "Application Layer Protocol Negotiation",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AMQP",
+    "meaning": "Advanced Message Queuing Protocol",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AMSI",
+    "meaning": "Antimalware Scan Interface",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AODR",
+    "meaning": "Authorizing Official Designated Representative",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AppArmor",
+    "meaning": "Application Armor",
+    "difficulty": 3
+  },
+  {
+    "acronym": "APPI",
+    "meaning": "Act on Protection of Personal Information",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ARO",
+    "meaning": "Annualized Rate of Occurrence",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AS-REP",
+    "meaning": "Authentication Service Reply",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ASLR",
+    "meaning": "Address Space Layout Randomization",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ASN1",
+    "meaning": "Abstract Syntax Notation One",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ASPM",
+    "meaning": "Application Security Posture Management",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ASR",
+    "meaning": "Attack Surface Reduction",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ASVS",
+    "meaning": "Application Security Verification Standard",
+    "difficulty": 3
+  },
+  {
+    "acronym": "AXFR",
+    "meaning": "Authoritative Zone Transfer",
+    "difficulty": 3
+  },
+  {
+    "acronym": "BCR",
+    "meaning": "Binding Corporate Rules",
+    "difficulty": 3
+  },
+  {
+    "acronym": "BOF",
+    "meaning": "Buffer Overflow",
+    "difficulty": 3
+  },
+  {
+    "acronym": "BPDU",
+    "meaning": "Bridge Protocol Data Unit",
+    "difficulty": 3
+  },
+  {
+    "acronym": "BPF",
+    "meaning": "Berkeley Packet Filter",
+    "difficulty": 3
+  },
+  {
+    "acronym": "BSIMM",
+    "meaning": "Building Security in Maturity Model",
+    "difficulty": 3
+  },
+  {
+    "acronym": "C2F",
+    "meaning": "Command and Control Framework",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CAASM",
+    "meaning": "Cyber Asset Attack Surface Management",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CACAO",
+    "meaning": "Collaborative Automated Course of Action Operations",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CAIQ",
+    "meaning": "Consensus Assessment Initiative Questionnaire",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CAPEC",
+    "meaning": "Common Attack Pattern Enumeration and Classification",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CARTA",
+    "meaning": "Continuous Adaptive Risk and Trust Assessment",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CASP",
+    "meaning": "CompTIA Advanced Security Practitioner",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CAVP",
+    "meaning": "Cryptographic Algorithm Validation Program",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CBAC",
+    "meaning": "Context Based Access Control",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CBC",
+    "meaning": "Cipher Block Chaining",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CCE",
+    "meaning": "Common Configuration Enumeration",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CCM",
+    "meaning": "Cloud Controls Matrix",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CCSP",
+    "meaning": "Certified Cloud Security Professional",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CEE",
+    "meaning": "Common Event Expression",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CEF",
+    "meaning": "Common Event Format",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CET",
+    "meaning": "Control Flow Enforcement Technology",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CFG",
+    "meaning": "Control Flow Guard",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CFPB",
+    "meaning": "Consumer Financial Protection Bureau",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CIEM",
+    "meaning": "Cloud Infrastructure Entitlement Management",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CMS",
+    "meaning": "Cryptographic Message Syntax",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CMVP",
+    "meaning": "Cryptographic Module Validation Program",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CNA",
+    "meaning": "CVE Numbering Authority",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CNAME",
+    "meaning": "Canonical Name",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CNF",
+    "meaning": "Cloud Native Network Function",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CoAP",
+    "meaning": "Constrained Application Protocol",
+    "difficulty": 3
+  },
+  {
+    "acronym": "COBIT",
+    "meaning": "Control Objectives for Information and Related Technologies",
+    "difficulty": 3
+  },
+  {
+    "acronym": "COMINT",
+    "meaning": "Communications Intelligence",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CONOPS",
+    "meaning": "Concept of Operations",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CPE",
+    "meaning": "Common Platform Enumeration",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CRAMM",
+    "meaning": "Central Computer and Telecommunications Agency Risk Analysis and Management Method",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CRISC",
+    "meaning": "Certified in Risk and Information Systems Control",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CRLF",
+    "meaning": "Carriage Return Line Feed",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CSAF",
+    "meaning": "Common Security Advisory Framework",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CSPRNG",
+    "meaning": "Cryptographically Secure Pseudo Random Number Generator",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CSR",
+    "meaning": "Certificate Signing Request",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CSWSH",
+    "meaning": "Cross Site WebSocket Hijacking",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CTR",
+    "meaning": "Counter Mode",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CWPP",
+    "meaning": "Cloud Workload Protection Platform",
+    "difficulty": 3
+  },
+  {
+    "acronym": "CybOX",
+    "meaning": "Cyber Observable Expression",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DACL",
+    "meaning": "Discretionary Access Control List",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DCOM",
+    "meaning": "Distributed Component Object Model",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DEP",
+    "meaning": "Data Execution Prevention",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DKIM",
+    "meaning": "DomainKeys Identified Mail",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DMARC",
+    "meaning": "Domain based Message Authentication Reporting and Conformance",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DN",
+    "meaning": "Distinguished Name",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DoH",
+    "meaning": "DNS over HTTPS",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DOM",
+    "meaning": "Document Object Model",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DoT",
+    "meaning": "DNS over TLS",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DP",
+    "meaning": "Differential Privacy",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DPAPI",
+    "meaning": "Data Protection Application Programming Interface",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DPIA",
+    "meaning": "Data Protection Impact Assessment",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DPO",
+    "meaning": "Data Protection Officer",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DREAD",
+    "meaning": "Damage Reproducibility Exploitability Affected Users Discoverability",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DRPS",
+    "meaning": "Digital Risk Protection Service",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DSAR",
+    "meaning": "Data Subject Access Request",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DSPM",
+    "meaning": "Data Security Posture Management",
+    "difficulty": 3
+  },
+  {
+    "acronym": "DTLS",
+    "meaning": "Datagram Transport Layer Security",
+    "difficulty": 3
+  },
+  {
+    "acronym": "EAR",
+    "meaning": "Export Administration Regulations",
+    "difficulty": 3
+  },
+  {
+    "acronym": "EBIOS",
+    "meaning": "Expression of Needs and Identification of Security Objectives",
+    "difficulty": 3
+  },
+  {
+    "acronym": "eBPF",
+    "meaning": "Extended Berkeley Packet Filter",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ECB",
+    "meaning": "Electronic Codebook",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ECC",
+    "meaning": "Elliptic Curve Cryptography",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ECDH",
+    "meaning": "Elliptic Curve Diffie Hellman",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ECDSA",
+    "meaning": "Elliptic Curve Digital Signature Algorithm",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ECH",
+    "meaning": "Encrypted Client Hello",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ECPA",
+    "meaning": "Electronic Communications Privacy Act",
+    "difficulty": 3
+  },
+  {
+    "acronym": "EF",
+    "meaning": "Exposure Factor",
+    "difficulty": 3
+  },
+  {
+    "acronym": "eIDAS",
+    "meaning": "Electronic Identification Authentication and Trust Services",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ELF",
+    "meaning": "Executable and Linkable Format",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ELINT",
+    "meaning": "Electronic Intelligence",
+    "difficulty": 3
+  },
+  {
+    "acronym": "EMET",
+    "meaning": "Enhanced Mitigation Experience Toolkit",
+    "difficulty": 3
+  },
+  {
+    "acronym": "EPP",
+    "meaning": "Endpoint Protection Platform",
+    "difficulty": 3
+  },
+  {
+    "acronym": "EPSS",
+    "meaning": "Exploit Prediction Scoring System",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ESNI",
+    "meaning": "Encrypted Server Name Indication",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ESP",
+    "meaning": "Encapsulating Security Payload",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ETW",
+    "meaning": "Event Tracing for Windows",
+    "difficulty": 3
+  },
+  {
+    "acronym": "FCI",
+    "meaning": "Federal Contract Information",
+    "difficulty": 3
+  },
+  {
+    "acronym": "FHE",
+    "meaning": "Fully Homomorphic Encryption",
+    "difficulty": 3
+  },
+  {
+    "acronym": "FIDO",
+    "meaning": "Fast Identity Online",
+    "difficulty": 3
+  },
+  {
+    "acronym": "FIDO2",
+    "meaning": "Fast Identity Online 2",
+    "difficulty": 3
+  },
+  {
+    "acronym": "FSTG",
+    "meaning": "Firmware Security Testing Guide",
+    "difficulty": 3
+  },
+  {
+    "acronym": "GCM",
+    "meaning": "Galois Counter Mode",
+    "difficulty": 3
+  },
+  {
+    "acronym": "GEOINT",
+    "meaning": "Geospatial Intelligence",
+    "difficulty": 3
+  },
+  {
+    "acronym": "GID",
+    "meaning": "Group Identifier",
+    "difficulty": 3
+  },
+  {
+    "acronym": "GOT",
+    "meaning": "Global Offset Table",
+    "difficulty": 3
+  },
+  {
+    "acronym": "GPEN",
+    "meaning": "GIAC Penetration Tester",
+    "difficulty": 3
+  },
+  {
+    "acronym": "gRPC",
+    "meaning": "Google Remote Procedure Call",
+    "difficulty": 3
+  },
+  {
+    "acronym": "GTFO",
+    "meaning": "Get the File Out",
+    "difficulty": 3
+  },
+  {
+    "acronym": "HIDS",
+    "meaning": "Host Intrusion Detection System",
+    "difficulty": 3
+  },
+  {
+    "acronym": "HIPS",
+    "meaning": "Host Intrusion Prevention System",
+    "difficulty": 3
+  },
+  {
+    "acronym": "HKDF",
+    "meaning": "HMAC based Key Derivation Function",
+    "difficulty": 3
+  },
+  {
+    "acronym": "HMAC",
+    "meaning": "Hash based Message Authentication Code",
+    "difficulty": 3
+  },
+  {
+    "acronym": "HOTP",
+    "meaning": "HMAC based One Time Password",
+    "difficulty": 3
+  },
+  {
+    "acronym": "HPP",
+    "meaning": "HTTP Parameter Pollution",
+    "difficulty": 3
+  },
+  {
+    "acronym": "HSM",
+    "meaning": "Hardware Security Module",
+    "difficulty": 3
+  },
+  {
+    "acronym": "HUMINT",
+    "meaning": "Human Intelligence",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IBE",
+    "meaning": "Identity Based Encryption",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ICES",
+    "meaning": "Integrated Cloud Email Security",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IDMEF",
+    "meaning": "Intrusion Detection Message Exchange Format",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IGW",
+    "meaning": "Internet Gateway",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IKE",
+    "meaning": "Internet Key Exchange",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IMINT",
+    "meaning": "Imagery Intelligence",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IODEF",
+    "meaning": "Incident Object Description Exchange Format",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IPFIX",
+    "meaning": "Internet Protocol Flow Information Export",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IRSA",
+    "meaning": "IAM Roles for Service Accounts",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ISA",
+    "meaning": "Interconnection Security Agreement",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ISAC",
+    "meaning": "Information Sharing and Analysis Center",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ISAKMP",
+    "meaning": "Internet Security Association and Key Management Protocol",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ISAO",
+    "meaning": "Information Sharing and Analysis Organization",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ISSAF",
+    "meaning": "Information Systems Security Assessment Framework",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ISSM",
+    "meaning": "Information Systems Security Manager",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ISSO",
+    "meaning": "Information Systems Security Officer",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ITAR",
+    "meaning": "International Traffic in Arms Regulations",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ITDR",
+    "meaning": "Identity Threat Detection and Response",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IV",
+    "meaning": "Initialization Vector",
+    "difficulty": 3
+  },
+  {
+    "acronym": "IXFR",
+    "meaning": "Incremental Zone Transfer",
+    "difficulty": 3
+  },
+  {
+    "acronym": "JIT",
+    "meaning": "Just in Time",
+    "difficulty": 3
+  },
+  {
+    "acronym": "KASLR",
+    "meaning": "Kernel Address Space Layout Randomization",
+    "difficulty": 3
+  },
+  {
+    "acronym": "KDC",
+    "meaning": "Key Distribution Center",
+    "difficulty": 3
+  },
+  {
+    "acronym": "KDF",
+    "meaning": "Key Derivation Function",
+    "difficulty": 3
+  },
+  {
+    "acronym": "KRBTGT",
+    "meaning": "Kerberos Ticket Granting Ticket",
+    "difficulty": 3
+  },
+  {
+    "acronym": "LAPS",
+    "meaning": "Local Administrator Password Solution",
+    "difficulty": 3
+  },
+  {
+    "acronym": "LDAPS",
+    "meaning": "Lightweight Directory Access Protocol Secure",
+    "difficulty": 3
+  },
+  {
+    "acronym": "LEEF",
+    "meaning": "Log Event Extended Format",
+    "difficulty": 3
+  },
+  {
+    "acronym": "LGPD",
+    "meaning": "Lei Geral de Protecao de Dados",
+    "difficulty": 3
+  },
+  {
+    "acronym": "LLDP",
+    "meaning": "Link Layer Discovery Protocol",
+    "difficulty": 3
+  },
+  {
+    "acronym": "LLMNR",
+    "meaning": "Link Local Multicast Name Resolution",
+    "difficulty": 3
+  },
+  {
+    "acronym": "LOL",
+    "meaning": "Living off the Land",
+    "difficulty": 3
+  },
+  {
+    "acronym": "LOLBAS",
+    "meaning": "Living off the Land Binaries and Scripts",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MAEC",
+    "meaning": "Malware Attribute Enumeration and Characterization",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MASINT",
+    "meaning": "Measurement and Signature Intelligence",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MASVS",
+    "meaning": "Mobile Application Security Verification Standard",
+    "difficulty": 3
+  },
+  {
+    "acronym": "mDNS",
+    "meaning": "Multicast Domain Name System",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MEHARI",
+    "meaning": "Method for Harmonized Analysis of Risk",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MIB",
+    "meaning": "Management Information Base",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MITRE",
+    "meaning": "Massachusetts Institute of Technology Research and Engineering",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MOA",
+    "meaning": "Memorandum of Agreement",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MPC",
+    "meaning": "Multi Party Computation",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MQTT",
+    "meaning": "Message Queuing Telemetry Transport",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MSTG",
+    "meaning": "Mobile Security Testing Guide",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MTD",
+    "meaning": "Moving Target Defense",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MTTC",
+    "meaning": "Mean Time to Contain",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MTTI",
+    "meaning": "Mean Time to Identify",
+    "difficulty": 3
+  },
+  {
+    "acronym": "MX",
+    "meaning": "Mail Exchange",
+    "difficulty": 3
+  },
+  {
+    "acronym": "NBAR",
+    "meaning": "Network Based Application Recognition",
+    "difficulty": 3
+  },
+  {
+    "acronym": "NBNS",
+    "meaning": "NetBIOS Name Service",
+    "difficulty": 3
+  },
+  {
+    "acronym": "NetFlow",
+    "meaning": "Network Flow",
+    "difficulty": 3
+  },
+  {
+    "acronym": "NIDS",
+    "meaning": "Network Intrusion Detection System",
+    "difficulty": 3
+  },
+  {
+    "acronym": "NIPS",
+    "meaning": "Network Intrusion Prevention System",
+    "difficulty": 3
+  },
+  {
+    "acronym": "NOP",
+    "meaning": "No Operation",
+    "difficulty": 3
+  },
+  {
+    "acronym": "NS",
+    "meaning": "Name Server",
+    "difficulty": 3
+  },
+  {
+    "acronym": "NSG",
+    "meaning": "Network Security Group",
+    "difficulty": 3
+  },
+  {
+    "acronym": "NX",
+    "meaning": "No Execute",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OCSF",
+    "meaning": "Open Cybersecurity Schema Framework",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OCSP",
+    "meaning": "Online Certificate Status Protocol",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OCTAVE",
+    "meaning": "Operationally Critical Threat Asset and Vulnerability Evaluation",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OID",
+    "meaning": "Object Identifier",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OIDC",
+    "meaning": "OpenID Connect",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OPA",
+    "meaning": "Open Policy Agent",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OSCAL",
+    "meaning": "Open Security Controls Assessment Language",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OSCE",
+    "meaning": "Offensive Security Certified Expert",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OSSEC",
+    "meaning": "Open Source Security",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OSSTMM",
+    "meaning": "Open Source Security Testing Methodology Manual",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OU",
+    "meaning": "Organizational Unit",
+    "difficulty": 3
+  },
+  {
+    "acronym": "OVAL",
+    "meaning": "Open Vulnerability and Assessment Language",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PAC",
+    "meaning": "Privilege Attribute Certificate",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PAP",
+    "meaning": "Permissible Actions Protocol",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PASTA",
+    "meaning": "Process for Attack Simulation and Threat Analysis",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PBKDF2",
+    "meaning": "Password Based Key Derivation Function 2",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PCNSA",
+    "meaning": "Palo Alto Networks Certified Network Security Administrator",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PCNSE",
+    "meaning": "Palo Alto Networks Certified Network Security Engineer",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PDPA",
+    "meaning": "Personal Data Protection Act",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PE",
+    "meaning": "Portable Executable",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PET",
+    "meaning": "Privacy Enhancing Technology",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PIA",
+    "meaning": "Privacy Impact Assessment",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PID",
+    "meaning": "Process Identifier",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PIE",
+    "meaning": "Position Independent Executable",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PIPL",
+    "meaning": "Personal Information Protection Law",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PKCS",
+    "meaning": "Public Key Cryptography Standards",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PLT",
+    "meaning": "Procedure Linkage Table",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PRNG",
+    "meaning": "Pseudo Random Number Generator",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PSA",
+    "meaning": "Pod Security Admission",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PSExec",
+    "meaning": "Process Execute",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PSP",
+    "meaning": "Pod Security Policy",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PTA",
+    "meaning": "Privacy Threshold Analysis",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PTES",
+    "meaning": "Penetration Testing Execution Standard",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PTR",
+    "meaning": "Pointer Record",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PTY",
+    "meaning": "Pseudo Terminal",
+    "difficulty": 3
+  },
+  {
+    "acronym": "PURL",
+    "meaning": "Package URL",
+    "difficulty": 3
+  },
+  {
+    "acronym": "QUIC",
+    "meaning": "Quick UDP Internet Connections",
+    "difficulty": 3
+  },
+  {
+    "acronym": "RASP",
+    "meaning": "Runtime Application Self Protection",
+    "difficulty": 3
+  },
+  {
+    "acronym": "RELRO",
+    "meaning": "Relocation Read Only",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ROLIE",
+    "meaning": "Resource Oriented Lightweight Information Exchange",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ROP",
+    "meaning": "Return Oriented Programming",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ROPA",
+    "meaning": "Records of Processing Activities",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ROSI",
+    "meaning": "Return on Security Investment",
+    "difficulty": 3
+  },
+  {
+    "acronym": "RPZ",
+    "meaning": "Response Policy Zone",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SA",
+    "meaning": "Security Association",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SABSA",
+    "meaning": "Sherwood Applied Business Security Architecture",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SACL",
+    "meaning": "System Access Control List",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SAM",
+    "meaning": "Security Account Manager",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SAMM",
+    "meaning": "Software Assurance Maturity Model",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SAN",
+    "meaning": "Subject Alternative Name",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SARIF",
+    "meaning": "Static Analysis Results Interchange Format",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SCA",
+    "meaning": "Software Composition Analysis",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SCAP",
+    "meaning": "Security Content Automation Protocol",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SCC",
+    "meaning": "Standard Contractual Clauses",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SCIM",
+    "meaning": "System for Cross domain Identity Management",
+    "difficulty": 3
+  },
+  {
+    "acronym": "seccomp",
+    "meaning": "Secure Computing Mode",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SEG",
+    "meaning": "Secure Email Gateway",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SEV",
+    "meaning": "Secure Encrypted Virtualization",
+    "difficulty": 3
+  },
+  {
+    "acronym": "sFlow",
+    "meaning": "Sampled Flow",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SGID",
+    "meaning": "Set Group Identifier",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SGX",
+    "meaning": "Software Guard Extensions",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SIG",
+    "meaning": "Shared Information Governance",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SIGINT",
+    "meaning": "Signals Intelligence",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SLE",
+    "meaning": "Single Loss Expectancy",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SLSA",
+    "meaning": "Supply chain Levels for Software Artifacts",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SMAP",
+    "meaning": "Supervisor Mode Access Prevention",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SMEP",
+    "meaning": "Supervisor Mode Execution Prevention",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SNI",
+    "meaning": "Server Name Indication",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SNORT",
+    "meaning": "Network Intrusion Detection and Prevention System",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SOA",
+    "meaning": "Start of Authority",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SPAN",
+    "meaning": "Switched Port Analyzer",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SPF",
+    "meaning": "Sender Policy Framework",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SRI",
+    "meaning": "Subresource Integrity",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SSAE",
+    "meaning": "Statement on Standards for Attestation Engagements",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SSCP",
+    "meaning": "Systems Security Certified Practitioner",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SSDEEP",
+    "meaning": "Context Triggered Piecewise Hash",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SSDF",
+    "meaning": "Secure Software Development Framework",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SSTI",
+    "meaning": "Server Side Template Injection",
+    "difficulty": 3
+  },
+  {
+    "acronym": "STIX",
+    "meaning": "Structured Threat Information Expression",
+    "difficulty": 3
+  },
+  {
+    "acronym": "STS",
+    "meaning": "Security Token Service",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SUID",
+    "meaning": "Set User Identifier",
+    "difficulty": 3
+  },
+  {
+    "acronym": "SWID",
+    "meaning": "Software Identification",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TAP",
+    "meaning": "Test Access Point",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TARA",
+    "meaning": "Threat Agent Risk Assessment",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TAXII",
+    "meaning": "Trusted Automated Exchange of Intelligence Information",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TCO",
+    "meaning": "Total Cost of Ownership",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TDIR",
+    "meaning": "Threat Detection Investigation and Response",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TDX",
+    "meaning": "Trust Domain Extensions",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TECHINT",
+    "meaning": "Technical Intelligence",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TEE",
+    "meaning": "Trusted Execution Environment",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TGS",
+    "meaning": "Ticket Granting Service",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TGT",
+    "meaning": "Ticket Granting Ticket",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TLSH",
+    "meaning": "Trend Micro Locality Sensitive Hash",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TOGAF",
+    "meaning": "The Open Group Architecture Framework",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TOTP",
+    "meaning": "Time based One Time Password",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TPM",
+    "meaning": "Trusted Platform Module",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TTPs",
+    "meaning": "Tactics Techniques and Procedures",
+    "difficulty": 3
+  },
+  {
+    "acronym": "TTY",
+    "meaning": "Teletypewriter",
+    "difficulty": 3
+  },
+  {
+    "acronym": "UAF",
+    "meaning": "Use After Free",
+    "difficulty": 3
+  },
+  {
+    "acronym": "UEBA",
+    "meaning": "User and Entity Behavior Analytics",
+    "difficulty": 3
+  },
+  {
+    "acronym": "UEFI",
+    "meaning": "Unified Extensible Firmware Interface",
+    "difficulty": 3
+  },
+  {
+    "acronym": "UID",
+    "meaning": "User Identifier",
+    "difficulty": 3
+  },
+  {
+    "acronym": "UPN",
+    "meaning": "User Principal Name",
+    "difficulty": 3
+  },
+  {
+    "acronym": "VDP",
+    "meaning": "Vulnerability Disclosure Program",
+    "difficulty": 3
+  },
+  {
+    "acronym": "VERIS",
+    "meaning": "Vocabulary for Event Recording and Incident Sharing",
+    "difficulty": 3
+  },
+  {
+    "acronym": "VEX",
+    "meaning": "Vulnerability Exploitability Exchange",
+    "difficulty": 3
+  },
+  {
+    "acronym": "VNF",
+    "meaning": "Virtual Network Function",
+    "difficulty": 3
+  },
+  {
+    "acronym": "WAFv2",
+    "meaning": "Web Application Firewall Version 2",
+    "difficulty": 3
+  },
+  {
+    "acronym": "WDAC",
+    "meaning": "Windows Defender Application Control",
+    "difficulty": 3
+  },
+  {
+    "acronym": "WinRM",
+    "meaning": "Windows Remote Management",
+    "difficulty": 3
+  },
+  {
+    "acronym": "WPAD",
+    "meaning": "Web Proxy Auto Discovery",
+    "difficulty": 3
+  },
+  {
+    "acronym": "WSDL",
+    "meaning": "Web Services Description Language",
+    "difficulty": 3
+  },
+  {
+    "acronym": "WSTG",
+    "meaning": "Web Security Testing Guide",
+    "difficulty": 3
+  },
+  {
+    "acronym": "X509",
+    "meaning": "X 509 Public Key Certificate Standard",
+    "difficulty": 3
+  },
+  {
+    "acronym": "XACML",
+    "meaning": "Extensible Access Control Markup Language",
+    "difficulty": 3
+  },
+  {
+    "acronym": "XSRF",
+    "meaning": "Cross Site Request Forgery",
+    "difficulty": 3
+  },
+  {
+    "acronym": "YARA",
+    "meaning": "Yet Another Ridiculous Acronym",
+    "difficulty": 3
+  },
+  {
+    "acronym": "ZKP",
+    "meaning": "Zero Knowledge Proof",
+    "difficulty": 3
+  }
+]
